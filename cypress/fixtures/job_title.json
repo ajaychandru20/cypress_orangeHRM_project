@@ -1,0 +1,152 @@
+[
+  {
+    "jobTitle": "Software Tester",
+    "description": "Responsible for manual and automated testing of web applications to ensure quality and reliability.",
+    "notes": "Experience with test case writing and defect tracking required."
+  },
+  {
+    "jobTitle": "QA Automation Engineer",
+    "description": "Designs and maintains automated test scripts for regression and API testing.",
+    "notes": "Knowledge of Selenium, Cypress, or RestAssured preferred."
+  },
+  {
+    "jobTitle": "Frontend Developer",
+    "description": "Builds user interfaces using modern JavaScript frameworks.",
+    "notes": "Strong skills in HTML, CSS, and React."
+  },
+  {
+    "jobTitle": "Backend Developer",
+    "description": "Develops server-side logic, APIs, and database integrations.",
+    "notes": "Experience with Java, Node.js, or PHP is required."
+  },
+  {
+    "jobTitle": "Full Stack Developer",
+    "description": "Works on both frontend and backend components of web applications.",
+    "notes": "Must be comfortable handling end-to-end development."
+  },
+  {
+    "jobTitle": "DevOps Engineer",
+    "description": "Manages CI/CD pipelines, deployments, and infrastructure automation.",
+    "notes": "Experience with Docker, Kubernetes, and cloud platforms."
+  },
+  {
+    "jobTitle": "Business Analyst",
+    "description": "Analyzes business requirements and translates them into functional specifications.",
+    "notes": "Strong communication and documentation skills needed."
+  },
+  {
+    "jobTitle": "Project Manager",
+    "description": "Plans, executes, and delivers projects within scope and timeline.",
+    "notes": "PMP or Agile certification is a plus."
+  },
+  {
+    "jobTitle": "Scrum Master",
+    "description": "Facilitates Agile ceremonies and removes team impediments.",
+    "notes": "Hands-on experience with Agile/Scrum frameworks."
+  },
+  {
+    "jobTitle": "Product Owner",
+    "description": "Defines product vision and prioritizes the product backlog.",
+    "notes": "Acts as a bridge between business and development teams."
+  },
+  {
+    "jobTitle": "UI/UX Designer",
+    "description": "Designs intuitive user interfaces and improves user experience.",
+    "notes": "Experience with Figma or Adobe XD preferred."
+  },
+  {
+    "jobTitle": "Database Administrator",
+    "description": "Manages database performance, security, and backups.",
+    "notes": "Strong knowledge of MySQL or PostgreSQL."
+  },
+  {
+    "jobTitle": "System Administrator",
+    "description": "Maintains servers, operating systems, and system security.",
+    "notes": "Linux administration experience required."
+  },
+  {
+    "jobTitle": "Cloud Engineer",
+    "description": "Designs and manages cloud-based infrastructure solutions.",
+    "notes": "Experience with AWS, Azure, or GCP."
+  },
+  {
+    "jobTitle": "Security Analyst",
+    "description": "Monitors systems for security threats and vulnerabilities.",
+    "notes": "Knowledge of OWASP and penetration testing tools."
+  },
+  {
+    "jobTitle": "Performance Test Engineer",
+    "description": "Conducts load, stress, and performance testing.",
+    "notes": "Hands-on experience with JMeter or Gatling."
+  },
+  {
+    "jobTitle": "Mobile App Tester",
+    "description": "Tests mobile applications across Android and iOS platforms.",
+    "notes": "Experience with real devices and emulators."
+  },
+  {
+    "jobTitle": "API Test Engineer",
+    "description": "Validates REST and SOAP APIs for functionality and performance.",
+    "notes": "Postman and RestAssured knowledge required."
+  },
+  {
+    "jobTitle": "Data Analyst",
+    "description": "Analyzes data and provides actionable business insights.",
+    "notes": "Strong SQL and Excel skills required."
+  },
+  {
+    "jobTitle": "Data Engineer",
+    "description": "Builds and maintains data pipelines and ETL processes.",
+    "notes": "Experience with big data tools is a plus."
+  },
+  {
+    "jobTitle": "Machine Learning Engineer",
+    "description": "Develops machine learning models and deploys them to production.",
+    "notes": "Strong Python and ML framework knowledge needed."
+  },
+  {
+    "jobTitle": "Technical Support Engineer",
+    "description": "Provides technical assistance and troubleshooting support.",
+    "notes": "Good communication and problem-solving skills."
+  },
+  {
+    "jobTitle": "IT Support Specialist",
+    "description": "Handles hardware, software, and network support tasks.",
+    "notes": "Basic networking knowledge required."
+  },
+  {
+    "jobTitle": "Release Manager",
+    "description": "Plans and manages software releases across environments.",
+    "notes": "Strong coordination and documentation skills."
+  },
+  {
+    "jobTitle": "Configuration Manager",
+    "description": "Manages system configurations and version control.",
+    "notes": "Experience with Git and configuration tools."
+  },
+  {
+    "jobTitle": "Technical Writer",
+    "description": "Creates technical documentation and user manuals.",
+    "notes": "Excellent written communication skills required."
+  },
+  {
+    "jobTitle": "Automation Architect",
+    "description": "Designs scalable automation frameworks and strategies.",
+    "notes": "Strong understanding of test architecture."
+  },
+  {
+    "jobTitle": "Test Lead",
+    "description": "Leads testing activities and manages QA teams.",
+    "notes": "Experience in test planning and team coordination."
+  },
+  {
+    "jobTitle": "Quality Manager",
+    "description": "Defines quality standards and ensures compliance.",
+    "notes": "Focus on process improvement and audits."
+  },
+  {
+    "jobTitle": "Release QA Engineer",
+    "description": "Ensures production readiness and release quality.",
+    "notes": "Final gatekeeper before production deployment."
+  }
+]
